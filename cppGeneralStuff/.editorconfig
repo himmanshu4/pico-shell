@@ -1,0 +1,21 @@
+[*]
+max_line_length = 80
+
+[*.{c,cpp,h,hpp}]
+# Base spacing and tabs
+indent_style = space
+indent_size = 3
+cpp_preserve_blank_lines_in_declarations = 1
+cpp_preserve_blank_lines_in_code = 1
+
+# Force braces to stay on the SAME line for all C/C++ structures
+cpp_new_line_before_open_brace_namespace = same_line
+cpp_new_line_before_open_brace_type = same_line
+cpp_new_line_before_open_brace_function = same_line
+cpp_new_line_before_open_brace_block = same_line
+cpp_new_line_before_open_brace_lambda = same_line
+
+# Keep keywords on the same line as closing braces (e.g., "} else {" or "} while (x);")
+cpp_new_line_before_catch = false
+cpp_new_line_before_else = false
+cpp_new_line_before_while_in_do_while = false

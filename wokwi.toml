@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "build/pico-shell.uf2"
+elf = "build/pico-shell.elf"
